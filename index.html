@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0c0d10">
+<meta name="description" content="ItsUnshackled — researched stories of mysteries, true crime, historical tragedies and unexplained events.">
+<title>ItsUnshackled | Case Files & Mysteries</title>
+<style>
+:root{--bg:#0c0d10;--panel:#15171c;--panel2:#1c1f26;--text:#f4f1ed;--muted:#aaaab1;--line:#30323a;--red:#d45151;--pink:#f08a7b;--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 78% -8%,#45242a 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}a{color:inherit}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:#0c0d10eF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}.nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:950;letter-spacing:.13em;text-decoration:none;font-size:1.08rem}.brand span{color:var(--pink)}nav{display:flex;gap:22px}nav a{font-size:.9rem;color:var(--muted);text-decoration:none}nav a:hover,.read:hover{color:white}
+.hero{padding:78px 0 58px;display:grid;grid-template-columns:1.25fr .75fr;gap:42px;align-items:center}.eyebrow{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--pink);font-weight:850}h1{font-size:clamp(2.7rem,6.4vw,5.3rem);line-height:.99;letter-spacing:-.06em;margin:16px 0 20px;max-width:760px}h1 em{font-style:normal;color:var(--pink)}.lead{font-size:1.08rem;color:#c5c2c4;max-width:680px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.btn{display:inline-flex;justify-content:center;align-items:center;padding:11px 17px;border:1px solid var(--line);border-radius:8px;text-decoration:none;font-weight:750}.primary{background:var(--red);border-color:var(--red);color:white}.primary:hover{background:#b83f43}.quiet{background:var(--panel);color:var(--text)}
+.hero-art{height:330px;border:1px solid #56353b;border-radius:18px;background:linear-gradient(145deg,#40252c,#1a1c23 62%,#111216);padding:26px;display:flex;align-items:end;position:relative;overflow:hidden}.hero-art:before{content:"";position:absolute;width:240px;height:240px;border:1px solid #c16b6555;border-radius:50%;right:-50px;top:-50px;box-shadow:0 0 0 25px #c16b6517,0 0 0 55px #c16b650d}.hero-art:after{content:"ITSUNSHACKLED / FIELD ARCHIVE";position:absolute;top:25px;left:26px;font-size:.68rem;letter-spacing:.18em;color:#e6a29a}.stamp{position:relative;border-left:3px solid var(--red);padding-left:16px}.stamp small{color:#c4a6a6;text-transform:uppercase;letter-spacing:.13em}.stamp strong{display:block;font-size:1.65rem;line-height:1.2;margin-top:5px}
+section.content{padding:35px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:22px}.section-head h2{margin:5px 0 0;font-size:1.9rem;letter-spacing:-.04em}.section-head p{max-width:510px;margin:0;color:var(--muted);font-size:.9rem}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 20px}.filter{font:inherit;font-size:.82rem;color:#d8d5d4;background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:7px 13px;cursor:pointer}.filter.active{background:#47272d;border-color:#8c464c;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.case{background:var(--panel);border:1px solid var(--line);border-radius:13px;overflow:hidden;display:flex;flex-direction:column;min-height:270px}.case-banner{height:112px;padding:16px;display:flex;align-items:end;position:relative;background:linear-gradient(135deg,#43272e,#252833 70%,#17191f)}.case-banner:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0b0c0fdc,transparent 85%)}.case-banner span{position:relative;z-index:1;color:#f0b1a8;font-size:.68rem;letter-spacing:.15em;text-transform:uppercase}.case-body{padding:17px;display:flex;flex-direction:column;flex:1}.case h3{font-size:1.08rem;line-height:1.3;margin:0 0 8px}.case p{font-size:.88rem;color:var(--muted);margin:0 0 15px}.meta{font-size:.72rem;color:#d18c84;margin-top:auto;padding-top:5px}.tag{display:inline-block;border:1px solid #604047;color:#e7a69e;border-radius:99px;padding:2px 8px;font-size:.68rem;margin:0 5px 7px 0}.read{font-size:.84rem;color:var(--pink);font-weight:750;text-decoration:none}
+.empty{display:none;color:var(--muted);padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.archive-note,.about-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}.archive-note p,.about-card p{color:var(--muted);margin-bottom:0}.sponsor{margin:42px 0;background:linear-gradient(120deg,#281c21,#17191f);border:1px solid #684047;border-radius:16px;padding:25px;display:grid;grid-template-columns:1fr auto;gap:22px;align-items:center}.sponsor h2{margin:7px 0;font-size:1.55rem}.sponsor p{color:#c4bfc1;max-width:690px;margin:0;font-size:.9rem}.sponsor .btn{white-space:nowrap}.disclosure{font-size:.76rem;color:#aaa2a5;margin-top:11px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.about-card h3{margin:0 0 8px}.about-card p{font-size:.91rem}
+footer{margin-top:48px;border-top:1px solid var(--line);padding:26px 0 38px;color:var(--muted);font-size:.82rem}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:55px 0 35px;gap:24px}.hero-art{height:220px}.grid{grid-template-columns:1fr 1fr}.sponsor{grid-template-columns:1fr}.sponsor .btn{justify-self:start}.section-head{display:block}.section-head p{margin-top:9px}.nav{min-height:62px}nav{gap:12px}nav a{font-size:.78rem}}
+@media(max-width:520px){.wrap{width:calc(100% - 28px)}.grid,.about-grid{grid-template-columns:1fr}.case{min-height:0}.case-banner{height:95px}.brand{font-size:.9rem}nav{gap:9px}nav a{font-size:.72rem}.hero{padding-top:45px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#top">ITS<span>UNSHACKLED</span></a>
+<nav aria-label="Main navigation"><a href="#cases">Case files</a><a href="#archive">Archive</a><a href="#about">About</a></nav>
+</div></header>
+<main id="top"><div class="wrap">
+<section class="hero">
+<div><div class="eyebrow">Mysteries · True crime · History</div>
+<h1>The stories that refuse to be <em>forgotten.</em></h1>
+<p class="lead">A growing archive of real cases, unexplained disappearances, historical tragedies and mysteries that still raise questions. We separate documented facts from allegations and theories, and remember the people behind every story.</p>
+<div class="actions"><a class="btn primary" href="#cases">Explore case files</a><a class="btn quiet" href="#about">About the archive</a></div>
+</div>
+<div class="hero-art" role="img" aria-label="Dark investigative archive artwork"><div class="stamp"><small>Independent story archive</small><strong>Every clue.<br>Every question.<br>Every story.</strong></div></div>
+</section>
+
+<section class="content" id="cases">
+<div class="section-head"><div><div class="eyebrow">Previously covered on ItsUnshackled</div><h2>Explore the case files</h2></div><p>Start with stories we've already developed for the ItsUnshackled series. More researched case pages will be added over time.</p></div>
+<div class="filters" aria-label="Filter case files">
+<button class="filter active" data-filter="all">All stories</button><button class="filter" data-filter="mystery">Mysteries</button><button class="filter" data-filter="crime">True crime</button><button class="filter" data-filter="disaster">Disasters</button>
+</div>
+<div class="grid" id="caseGrid">
+<article class="case" data-category="crime"><div class="case-banner"><span>Historical true crime · 1929</span></div><div class="case-body"><div><span class="tag">Family massacre</span><span class="tag">Historical case</span></div><h3>The Lawson Family Massacre</h3><p>On Christmas Day 1929, Charlie Lawson killed his wife and six of their children in North Carolina. One son survived. The motive has remained a subject of debate.</p><div class="meta">Motive disputed · Historical case</div></div></article>
+<article class="case" data-category="crime"><div class="case-banner"><span>Brownsville, Texas · 2003</span></div><div class="case-body"><div><span class="tag">True crime</span><span class="tag">Court case</span></div><h3>Angela Camacho &amp; John Allen Rubio</h3><p>A deeply disturbing Brownsville case involving the deaths of three young children and a criminal investigation that led to court proceedings.</p><div class="meta">Criminal convictions · Case history</div></div></article>
+<article class="case" data-category="mystery"><div class="case-banner"><span>Atlantic Ocean · 1872</span></div><div class="case-body"><div><span class="tag">Maritime mystery</span><span class="tag">Disappearance</span></div><h3>The Mary Celeste</h3><p>A merchant ship was found adrift in the Atlantic with its crew missing. The ship's abandonment became one of the best-known maritime mysteries.</p><div class="meta">Crew disappearance unexplained</div></div></article>
+<article class="case" data-category="disaster"><div class="case-banner"><span>Japan · 1985</span></div><div class="case-body"><div><span class="tag">Aviation disaster</span><span class="tag">Investigation</span></div><h3>Japan Airlines Flight 123</h3><p>A catastrophic aviation accident that led to an extensive investigation and major lessons for aircraft maintenance and aviation safety.</p><div class="meta">Cause investigated · Safety lessons</div></div></article>
+<article class="case" data-category="disaster"><div class="case-banner"><span>Kansas City, USA · 1981</span></div><div class="case-body"><div><span class="tag">Structural failure</span><span class="tag">Engineering</span></div><h3>The Kansas City Skywalk Collapse</h3><p>A hotel walkway collapse that became a landmark case in structural engineering, design review and professional responsibility.</p><div class="meta">Engineering failure · Investigated</div></div></article>
+<article class="case" data-category="crime"><div class="case-banner"><span>Keddie, California · 1981</span></div><div class="case-body"><div><span class="tag">Unsolved murders</span><span class="tag">Cold case</span></div><h3>The Keddie Cabin Murders</h3><p>A multiple homicide at a California resort community. The case has drawn decades of attention, with key questions and accountability still unresolved.</p><div class="meta">Unsolved · Cold case</div></div></article>
+<article class="case" data-category="mystery"><div class="case-banner"><span>Norway · 1970</span></div><div class="case-body"><div><span class="tag">Unidentified person</span><span class="tag">Mystery</span></div><h3>The Isdal Woman</h3><p>An unidentified woman was found dead in Norway's Isdalen valley. Conflicting clues and the mystery surrounding her identity have kept the case in public discussion.</p><div class="meta">Identity unresolved</div></div></article>
+<article class="case" data-category="mystery"><div class="case-banner"><span>United States · 1971</span></div><div class="case-body"><div><span class="tag">Disappearance</span><span class="tag">Unsolved</span></div><h3>The D.B. Cooper Case</h3><p>A passenger using the name Dan Cooper disappeared after hijacking a plane and parachuting away. His identity and ultimate fate remain unknown.</p><div class="meta">Identity and fate unknown</div></div></article>
+<article class="case" data-category="disaster"><div class="case-banner"><span>Austria · 2015</span></div><div class="case-body"><div><span class="tag">Human tragedy</span><span class="tag">Smuggling case</span></div><h3>The Parndorf Truck Tragedy</h3><p>In August 2015, 71 people were found dead in a refrigerated lorry abandoned near Parndorf, Austria, in a case linked to human smuggling.</p><div class="meta">Criminal case · 2015</div></div></article>
+<article class="case" data-category="crime"><div class="case-banner"><span>Indonesia · Case feature</span></div><div class="case-body"><div><span class="tag">True crime</span><span class="tag">Case feature</span></div><h3>Silva Nur Intania Putri Case</h3><p>A case featured in the ItsUnshackled short-form series. A fuller, source-linked timeline will be added as the case file is prepared for the archive.</p><div class="meta">Archive entry · Expanded research pending</div></div></article>
+</div>
+<div class="empty" id="emptyState">No case files in this category yet.</div>
+</section>
+
+<section class="content" id="archive"><div class="archive-note"><div class="eyebrow">The archive is growing</div><h2>More stories. More questions.</h2><p>We will continue adding case histories, timelines, primary-source links and updates. Each case should make clear what is confirmed, what was alleged, what remains disputed and what is still unknown.</p></div></section>
+
+<section class="sponsor" aria-labelledby="sponsor-title"><div><div class="eyebrow">Sponsored external link</div><h2 id="sponsor-title">Visit a third-party destination</h2><p>This optional link opens an external advertising destination. Offers and content are controlled by the third party, not ItsUnshackled. You do not need to click it to read this archive.</p><div class="disclosure">Advertising link · Third-party destination · Opens in a new tab</div></div><a class="btn primary" href="https://uplcm.com/4/12455196" target="_blank" rel="sponsored noopener noreferrer">Visit sponsored link ↗</a></section>
+
+<section class="content" id="about"><div class="section-head"><div><div class="eyebrow">Who we are</div><h2>About ItsUnshackled</h2></div></div><div class="about-grid">
+<div class="about-card"><h3>Stories with context</h3><p>ItsUnshackled covers true-crime cases, mysteries, unusual events and historical tragedies. We aim to tell stories clearly, respectfully and with attention to the people affected.</p></div>
+<div class="about-card"><h3>Accuracy over speculation</h3><p>We distinguish established facts from police statements, allegations, witness accounts and theories. An unresolved question is not proof of a conspiracy, and a theory is not a confirmed fact.</p></div>
+</div></section>
+</div></main>
+<footer><div class="wrap foot"><div>© <span id="year"></span> ItsUnshackled. All rights reserved.</div><div>Independent storytelling · Research · Respect</div></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const buttons=[...document.querySelectorAll('.filter')],cards=[...document.querySelectorAll('.case')],empty=document.getElementById('emptyState');
+buttons.forEach(btn=>btn.addEventListener('click',()=>{buttons.forEach(b=>b.classList.toggle('active',b===btn));let shown=0;cards.forEach(card=>{const match=btn.dataset.filter==='all'||card.dataset.category===btn.dataset.filter;card.style.display=match?'flex':'none';if(match)shown++});empty.style.display=shown?'none':'block'}));
+</script>
+</body></html>
